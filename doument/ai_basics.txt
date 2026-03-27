@@ -1,0 +1,29 @@
+Pre-training is the first big step in making an LLM. In this phase the model reads 
+trillions of tokens from internet, books and code. It learns to predict the next word.
+ During pre-training the embedding table and all transformer weights get trained.
+After pre-training the model has general knowledge but it is not helpful or safe yet.
+RAG means Retrieval Augmented Generation. 
+It is a technique to give extra knowledge to LLM without fine-tuning. 
+First we take documents, split them into chunks, convert into embeddings and store in vector 
+database. When user asks a question, we retrieve similar chunks and add them in the prompt.
+This way the model gives accurate answers with less hallucination. RAG is very popular for
+building company chatbots and knowledge bases.
+Grok is the LLM made by xAI company of Elon Musk.
+ It is inspired by Hitchhiker's Guide to the Galaxy.
+Grok is designed to be maximum truth-seeking and helpful. 
+It has real-time knowledge through X (Twitter) integration. 
+Grok-2 and Grok-3 models are very strong in reasoning, coding and humor.
+People use Grok through xAI API or Groq for fast inference.\
+Grok is the LLM made by xAI company of Elon Musk. 
+It is inspired by Hitchhiker's Guide to the Galaxy. 
+Grok is designed to be maximum truth-seeking and helpful. 
+It has real-time knowledge through X (Twitter) integration. 
+Grok-2 and Grok-3 models are very strong in reasoning, coding and humor. 
+People use Grok through xAI API or Groq for fast inference.
+In 2026 freelancing in AI is very profitable. 
+Most demanded skills are RAG pipeline, LangChain, LangGraph and custom chatbots. 
+Beginners can start with $15-30 per hour on Upwork by building simple PDF Q&A bots. 
+After making 3-4 portfolio projects on GitHub, one can easily earn 50k-2 lakh rupees extra every month working part-time.
+ Key is to show working demo and fast delivery.
+ vk bhai is our premium crickter
+ bikash bhai is my friend
